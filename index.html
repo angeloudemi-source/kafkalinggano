@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Happy Birthday!</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <main class="deck">
+    <!-- SLIDE 1: OPENING -->
+    <section class="slide active" id="slide1">
+      <div class="top-label">A LITTLE SURPRISE FOR YOU</div>
+      <div class="cake cake-large">
+  <img src="assets/images/birthdaycake.png" alt="Birthday Cake">
+</div>
+      <h1>Happy Birthday</h1>
+      <button class="next-btn" data-next="2">CLICK TO OPEN </button>
+    </section>
+
+    <!-- SLIDE 2: IT'S YOUR DAY -->
+<section class="slide calendar-slide" id="slide2">
+
+  <div class="calendar-header">
+    <h2>It's Your Day!</h2>
+  </div>
+
+  <div class="calendar-spiral"></div>
+
+  <div class="calendar-paper">
+
+    <div class="calendar-month">
+      <span>DECEMBER</span>
+      <span>2026</span>
+    </div>
+
+    <div class="calendar-grid">
+
+      <div class="calendar-weekday">MONDAY</div>
+      <div class="calendar-weekday">TUESDAY</div>
+      <div class="calendar-weekday">WEDNESDAY</div>
+      <div class="calendar-weekday">THURSDAY</div>
+      <div class="calendar-weekday">FRIDAY</div>
+      <div class="calendar-weekday">SATURDAY</div>
+      <div class="calendar-weekday">SUNDAY</div>
+
+      <div class="calendar-empty"></div>
+
+      <div class="calendar-date">1</div>
+      <div class="calendar-date">2</div>
+      <div class="calendar-date">3</div>
+      <div class="calendar-date">4</div>
+      <div class="calendar-date">5</div>
+      <div class="calendar-date">6</div>
+
+      <div class="calendar-date">7</div>
+      <div class="calendar-date">8</div>
+      <div class="calendar-date">9</div>
+      <div class="calendar-date">10</div>
+      <div class="calendar-date">11</div>
+      <div class="calendar-date">12</div>
+      <div class="calendar-date">13</div>
+
+      <div class="calendar-date">14</div>
+      <div class="calendar-date">15</div>
+      <div class="calendar-date">16</div>
+      <div class="calendar-date">17</div>
+      <div class="calendar-date">18</div>
+      <div class="calendar-date">19</div>
+
+      <div class="calendar-date birthday-date">
+        <span class="date-number">20</span>
+        <span class="date-star">★</span>
+        <img src="assets/images/cake-calender.png" alt="Birthday cake">
+        <strong>happy b'day!</strong>
+      </div>
+
+      <div class="calendar-date">21</div>
+      <div class="calendar-date">22</div>
+      <div class="calendar-date">23</div>
+      <div class="calendar-date">24</div>
+      <div class="calendar-date">25</div>
+      <div class="calendar-date">26</div>
+      <div class="calendar-date">27</div>
+
+      <div class="calendar-date">28</div>
+      <div class="calendar-date">29</div>
+      <div class="calendar-date">30</div>
+      <div class="calendar-date">31</div>
+
+    </div> <!-- calendar-grid -->
+  </div> <!-- calendar-paper -->
+
+  <button class="next-btn" data-next="3">
+    CLICK ME 
+  </button>
+
+</section> <!-- slide2 -->
+
+<!-- SLIDE 3: BIRTHDAY BOY -->
+<section class="slide birthday-boy-slide" id="slide3">
+
+  <!-- LEFT: YOUR PORTRAIT PHOTO -->
+<div class="gallery-screen">
+    <img
+        src="assets/images/birthday-boy-photo.jpeg"
+        alt="Birthday Boy"
+        class="birthday-main-photo"
+    >
+</div>
+
+  <!-- RIGHT: BIRTHDAY POSTER -->
+  <div class="birthday-poster">
+
+    <span class="poster-star star-one">★</span>
+    <span class="poster-star star-two">★</span>
+    <span class="poster-star star-three">★</span>
+    <span class="poster-star star-four">★</span>
+    <span class="poster-star star-five">★</span>
+
+    <div class="poster-content">
+      <h1>Birthday</h1>
+      <div class="poster-sparkle">✦</div>
+      <h1>Boy</h1>
+    </div>
+
+    <span class="poster-credit">@paradqox</span>
+
+  </div>
+
+  <button class="next-btn" data-next="4">NEXT</button>
+
+</section>
+
+<!-- SLIDE 4: MAKE A WISH -->
+<section class="slide wish-slide" id="slide4">
+
+    <h2>Make A Wish</h2>
+
+    <div class="age-cake">
+
+        <span class="age">2</span>
+
+        <div class="birthday-cake-css">
+            <div class="candles">
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+            </div>
+
+            <div class="cake-top"></div>
+            <div class="cake-cream"></div>
+            <div class="cake-layer cake-upper"></div>
+            <div class="cake-drip"></div>
+            <div class="cake-cream cake-middle-cream"></div>
+            <div class="cake-layer cake-middle"></div>
+            <div class="cake-cream cake-bottom-cream"></div>
+            <div class="cake-layer cake-bottom"></div>
+            <div class="cake-plate"></div>
+        </div>
+
+        <span class="age">1</span>
+
+    </div>
+
+    <p class="wish-copy" id="wishCopy">
+        Close your eyes and make a wish ✨
+    </p>
+
+    <button class="next-btn" id="wishButton">
+        BLOW THE CANDLES
+    </button>
+
+    <button class="text-next" data-next="5">
+        CONTINUE →
+    </button>
+
+</section>
+
+
+ <!-- SLIDE 5: BIRTHDAY LETTER -->
+<section class="slide letter-slide" id="slide5">
+
+    <div class="letter-content" id="letterText">
+
+        <h2><strong>Selamat ulang tahun!!</strong></h2>
+
+        <p class="letter-subtitle">
+            <em>Ucapan selamat ulang tahun dari perempuan yang masih ingin mengenalmu lebih jauh.</em>
+        </p>
+
+        <p>
+            Bertambah usia, meski sebenarnya waktu terus berjalan dan diam-diam
+            membawa kita semakin jauh dari hari kemarin. Hai, tuan, selamat
+            ulang tahun dari Ann.
+        </p>
+
+        <p>
+            Semoga panjang umur, semoga selalu sehat, semoga segala hal baik
+            senantiasa menemukan jalan menuju kehidupanmu. Semoga kamu selalu
+            didekatkan dengan orang-orang yang tulus menyayangimu, dipertemukan
+            dengan banyak kesempatan baik, diberi kemudahan dalam setiap urusan,
+            dan tidak pernah kekurangan hal-hal kecil yang membuatmu bahagia.
+            Semoga apa pun yang sedang kamu perjuangkan hari ini, kelak bisa
+            kamu lihat sebagai sesuatu yang berhasil kamu lewati dengan baik.
+        </p>
+
+        <p>
+            Nanti, akan ada banyak pilihan dalam hidup yang mungkin tidak selalu
+            mudah untuk kamu tentukan. Ada keputusan yang baru bisa kamu pahami
+            setelah menjalaninya, ada jalan yang mungkin harus kamu tempuh meski
+            tidak sesuai dengan apa yang pernah kamu rencanakan. Akan ada
+            hal-hal yang berjalan di luar harapan, juga beberapa hari yang
+            mungkin terasa lebih berat daripada biasanya. Namun, semoga kamu
+            selalu punya keberanian untuk memilih jalanmu sendiri, kebijaksanaan
+            untuk menerima hal-hal yang tidak bisa kamu ubah, dan kelapangan
+            hati untuk memaafkan dirimu sendiri ketika sesuatu tidak berjalan
+            sebagaimana mestinya. Jangan terlalu keras kepada dirimu, Kano.
+            Kamu tidak harus selalu menjadi seseorang yang tahu segalanya atau
+            mampu menyelesaikan semuanya sendiri. Sesekali, tidak apa-apa untuk
+            berhenti sejenak, menarik napas, lalu melanjutkan perjalanan ketika
+            kamu sudah siap.
+        </p>
+
+        <p>
+            Terima kasih sudah menjadi seseorang yang bisa aku kenal dan sayangi.
+            Aku senang bisa mengenal isi kepalamu, mendengarkan cerita-ceritamu,
+            dan menemukan banyak hal menarik dari caramu melihat dunia. Aku
+            harap, di antara banyak hal yang akan kamu temui sepanjang perjalanan
+            hidupmu, akan selalu ada kebahagiaan yang menetap lebih lama,
+            ketenangan yang tidak mudah hilang, dan orang-orang yang membuatmu
+            merasa bahwa keberadaanmu begitu berarti. Semoga kamu tidak pernah
+            kehilangan bagian-bagian baik dari dirimu, juga tidak berhenti
+            menjadi seseorang yang selalu punya rasa ingin tahu terhadap dunia.
+        </p>
+
+        <p>
+            Selamat bertambah usia, tuan. Semoga tahun ini membawa lebih banyak
+            cerita baik untukmu. Semoga hidup memperlakukanmu dengan lembut,
+            dan semoga kamu selalu punya alasan untuk menyukai kehidupan yang
+            sedang kamu jalani.
+        </p>
+
+    </div>
+
+    <button class="next-btn" data-next="6">
+        CONTINUE →
+    </button>
+
+</section>
+<!-- END SLIDE 5 -->
+
+    <!-- SLIDE 6: ENDING -->
+    <section class="slide ending-slide" id="slide6">
+      <h2>From: ur cute gf</h2>
+      <div class="heart-photo"><img src="assets/images/birthday-boy-photo.jpeg" alt="Your portrait"></div>
+      <p class="ending-note">I hope your day is as lovely as you are.</p>
+      <button class="replay-btn" id="replayButton">↻ REPLAY</button>
+    </section>
+    <div class="slide-number" id="slideNumber">01 / 06</div>
+  </main>
+
+  <button class="music-btn" id="musicButton">
+    ♫ PLAY MUSIC
+  </button>
+
+  <audio id="birthdayAudio"
+         src="assets/music/Bleachers-Isimo.mp3"
+         preload="auto"
+         loop>
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
